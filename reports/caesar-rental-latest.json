@@ -1,14 +1,32 @@
 {
   "status": "completed",
-  "scanned_at": "2026-11-28T17:01:44.821058+00:00",
+  "scanned_at": "2026-11-28T23:50:10.151014+00:00",
   "groups": 122,
-  "messages": 19908,
-  "matches": 20,
+  "messages": 19968,
+  "matches": 23,
   "niche_studio": 2,
-  "one_bed": 18,
+  "one_bed": 21,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-11-28T19:20:28+00:00",
+      "url": "https://t.me/cyprusprop/986835",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-11-28T18:36:42+00:00",
+      "url": "https://t.me/severnyi_kipr/1754341",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-11-28T18:35:11+00:00",
+      "url": "https://t.me/cyprusprop/986832",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-11-28T12:02:22+00:00",
