@@ -2,17 +2,17 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 93,
-  "telegram_messages": 1055,
+  "telegram_messages": 1046,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 221,
+  "web_raw": 230,
   "web_accepted": 0,
-  "hub_raw": 23,
+  "hub_raw": 10,
   "hub_accepted": 0,
   "hub_source_counts": {
     "reddit": 0,
     "bluesky": 0,
-    "youtube": 23,
+    "youtube": 10,
     "forums": 0
   },
   "source_health": {
@@ -73,29 +73,26 @@
   "delivery_failures": 0,
   "qualification_review": 1,
   "rejects": {
+    "marketplace_ad": 66,
     "no_project_signal": 599,
-    "marketplace_ad": 64,
-    "duplicate_text": 224,
-    "reference_site_mention": 1,
-    "bot_author": 112,
-    "weak_project_signal": 8,
-    "crypto_or_earnings_recruitment": 2,
+    "duplicate_text": 223,
+    "weak_project_signal": 9,
     "education": 29,
+    "bot_author": 102,
+    "crypto_or_earnings_recruitment": 2,
     "job_seeker": 3,
     "employment_vacancy": 2,
     "news_content": 13
   },
   "web_rejects": {
-    "no_project_signal": 140,
-    "platform_or_product_promo": 14,
-    "weak_project_signal": 30,
+    "no_project_signal": 144,
+    "platform_or_product_promo": 17,
+    "weak_project_signal": 25,
     "existing_site_task_not_development": 2,
-    "community_directory": 1,
-    "service_provider_promo": 2
+    "education": 1
   },
   "hub_rejects": {
-    "education": 1,
-    "no_project_signal": 22
+    "no_project_signal": 10
   },
   "accepted_classes": {
     "WARM PROJECT": 1
@@ -106,8 +103,8 @@
   "languages": {
     "RU": 1
   },
-  "started_at": "2026-11-28T21:53:42.213591+00:00",
-  "completed_at": "2026-11-28T21:54:42.742464+00:00",
+  "started_at": "2026-11-29T01:37:03.900372+00:00",
+  "completed_at": "2026-11-29T01:38:04.939595+00:00",
   "new_leads": 1,
   "alerts": 0
 }
