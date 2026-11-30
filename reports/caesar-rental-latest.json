@@ -1,11 +1,11 @@
 {
   "status": "completed",
-  "scanned_at": "2026-11-29T17:05:41.722846+00:00",
+  "scanned_at": "2026-11-30T00:12:19.234785+00:00",
   "groups": 122,
-  "messages": 19970,
-  "matches": 27,
+  "messages": 19947,
+  "matches": 26,
   "niche_studio": 2,
-  "one_bed": 25,
+  "one_bed": 24,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
@@ -171,12 +171,6 @@
       "kind": "1+1",
       "date": "2026-11-12T07:34:08+00:00",
       "url": "https://t.me/Kibris_Cyprus/277602",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-10-30T22:09:11+00:00",
-      "url": "https://t.me/iskele_LongBeach/331670",
       "price_mentions": []
     }
   ],
