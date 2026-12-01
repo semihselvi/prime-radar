@@ -1,11 +1,11 @@
 {
   "status": "completed",
-  "scanned_at": "2026-11-30T21:26:41.725641+00:00",
+  "scanned_at": "2026-12-01T10:55:21.296139+00:00",
   "groups": 122,
   "messages": 20028,
-  "matches": 27,
+  "matches": 24,
   "niche_studio": 1,
-  "one_bed": 26,
+  "one_bed": 23,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
@@ -25,12 +25,6 @@
       "kind": "1+1",
       "date": "2026-11-30T20:43:34+00:00",
       "url": "https://t.me/NorthCyprus_Island/189123",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-11-30T15:35:47+00:00",
-      "url": "https://t.me/severnyi_kipr/1756393",
       "price_mentions": []
     },
     {
@@ -59,14 +53,6 @@
       "kind": "1+1",
       "date": "2026-11-29T09:19:02+00:00",
       "url": "https://t.me/NorthCyprus_Island/188816",
-      "price_mentions": [
-        "€ 1 "
-      ]
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-11-29T09:18:50+00:00",
-      "url": "https://t.me/northern_cyprus_forum/347628",
       "price_mentions": [
         "€ 1 "
       ]
@@ -141,12 +127,6 @@
       "kind": "1+1",
       "date": "2026-11-26T13:00:50+00:00",
       "url": "https://t.me/cyprusy/1290061",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-11-26T13:00:20+00:00",
-      "url": "https://t.me/NorthCyprus_Island/188296",
       "price_mentions": []
     },
     {
