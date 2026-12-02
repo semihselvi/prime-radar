@@ -2,17 +2,17 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 93,
-  "telegram_messages": 1268,
+  "telegram_messages": 1236,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 230,
+  "web_raw": 218,
   "web_accepted": 0,
-  "hub_raw": 23,
-  "hub_accepted": 0,
+  "hub_raw": 123,
+  "hub_accepted": 1,
   "hub_source_counts": {
     "reddit": 0,
     "bluesky": 0,
-    "youtube": 23,
+    "youtube": 123,
     "forums": 0
   },
   "source_health": {
@@ -51,8 +51,8 @@
     },
     "youtube": {
       "status": "healthy",
-      "attempted": 1,
-      "succeeded": 1,
+      "attempted": 2,
+      "succeeded": 2,
       "failed": 0,
       "failures": {}
     },
@@ -64,7 +64,7 @@
       "failures": {}
     }
   },
-  "hub_youtube_urls": 1,
+  "hub_youtube_urls": 2,
   "hub_forum_urls": 0,
   "errors": [
     "source_unavailable_or_degraded:bluesky,reddit"
@@ -73,33 +73,42 @@
   "delivery_failures": 0,
   "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 719,
-    "marketplace_ad": 66,
-    "education": 33,
-    "duplicate_text": 306,
-    "bot_author": 116,
-    "news_content": 12,
-    "employment_vacancy": 3,
+    "no_project_signal": 713,
+    "marketplace_ad": 64,
+    "education": 37,
+    "bot_author": 115,
+    "duplicate_text": 280,
+    "crypto_or_earnings_recruitment": 2,
     "weak_project_signal": 10,
-    "crypto_or_earnings_recruitment": 1,
-    "job_seeker": 2
+    "news_content": 9,
+    "employment_vacancy": 3,
+    "job_seeker": 3
   },
   "web_rejects": {
-    "no_project_signal": 146,
-    "platform_or_product_promo": 17,
-    "weak_project_signal": 23,
-    "existing_site_task_not_development": 2,
-    "content_article": 1
+    "no_project_signal": 132,
+    "platform_or_product_promo": 14,
+    "weak_project_signal": 29,
+    "education": 1,
+    "existing_site_task_not_development": 1
   },
   "hub_rejects": {
-    "education": 1,
-    "no_project_signal": 22
+    "education": 13,
+    "no_project_signal": 90,
+    "weak_project_signal": 17,
+    "reference_site_mention": 1,
+    "editorial_question_not_purchase": 1
   },
-  "accepted_classes": {},
-  "project_types": {},
-  "languages": {},
-  "started_at": "2026-12-01T19:55:03.218678+00:00",
-  "completed_at": "2026-12-01T19:56:08.677161+00:00",
+  "accepted_classes": {
+    "HOT PROJECT": 1
+  },
+  "project_types": {
+    "WEBSITE": 1
+  },
+  "languages": {
+    "EN": 1
+  },
+  "started_at": "2026-12-02T06:08:03.488035+00:00",
+  "completed_at": "2026-12-02T06:09:11.181036+00:00",
   "new_leads": 0,
   "alerts": 0
 }
