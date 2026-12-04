@@ -2,17 +2,17 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 93,
-  "telegram_messages": 1309,
+  "telegram_messages": 1371,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 204,
+  "web_raw": 230,
   "web_accepted": 0,
-  "hub_raw": 0,
+  "hub_raw": 23,
   "hub_accepted": 0,
   "hub_source_counts": {
     "reddit": 0,
     "bluesky": 0,
-    "youtube": 0,
+    "youtube": 23,
     "forums": 0
   },
   "source_health": {
@@ -50,9 +50,9 @@
       }
     },
     "youtube": {
-      "status": "no_targets",
-      "attempted": 0,
-      "succeeded": 0,
+      "status": "healthy",
+      "attempted": 1,
+      "succeeded": 1,
       "failed": 0,
       "failures": {}
     },
@@ -64,7 +64,7 @@
       "failures": {}
     }
   },
-  "hub_youtube_urls": 0,
+  "hub_youtube_urls": 1,
   "hub_forum_urls": 0,
   "errors": [
     "source_unavailable_or_degraded:bluesky,reddit"
@@ -73,32 +73,32 @@
   "delivery_failures": 0,
   "qualification_review": 0,
   "rejects": {
+    "no_project_signal": 779,
     "marketplace_ad": 70,
-    "no_project_signal": 740,
-    "duplicate_text": 334,
-    "bot_author": 105,
-    "job_seeker": 9,
+    "duplicate_text": 358,
+    "news_content": 2,
     "employment_vacancy": 3,
-    "education": 31,
-    "crypto_or_earnings_recruitment": 1,
-    "news_content": 6,
-    "weak_project_signal": 10
+    "education": 34,
+    "crypto_or_earnings_recruitment": 2,
+    "weak_project_signal": 11,
+    "job_seeker": 10,
+    "bot_author": 102
   },
   "web_rejects": {
-    "no_project_signal": 120,
-    "platform_or_product_promo": 12,
-    "weak_project_signal": 34,
-    "existing_site_task_not_development": 1,
-    "service_provider_promo": 4,
-    "employment_vacancy": 1,
-    "marketplace_directory": 1
+    "no_project_signal": 147,
+    "platform_or_product_promo": 18,
+    "weak_project_signal": 23,
+    "employment_vacancy": 1
   },
-  "hub_rejects": {},
+  "hub_rejects": {
+    "education": 1,
+    "no_project_signal": 22
+  },
   "accepted_classes": {},
   "project_types": {},
   "languages": {},
-  "started_at": "2026-12-03T20:43:33.205745+00:00",
-  "completed_at": "2026-12-03T20:44:32.973108+00:00",
+  "started_at": "2026-12-04T03:34:55.615456+00:00",
+  "completed_at": "2026-12-04T03:35:59.513832+00:00",
   "new_leads": 0,
   "alerts": 0
 }
