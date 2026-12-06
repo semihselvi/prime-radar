@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1066,
+  "telegram_messages": 1099,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 227,
+  "web_raw": 215,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -71,35 +71,30 @@
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 1,
+  "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 571,
-    "marketplace_ad": 68,
-    "education": 15,
-    "duplicate_text": 273,
-    "weak_project_signal": 12,
-    "bot_author": 105,
-    "job_seeker": 7,
-    "employment_vacancy": 2,
-    "news_content": 12
+    "no_project_signal": 639,
+    "marketplace_ad": 60,
+    "bot_author": 115,
+    "duplicate_text": 220,
+    "weak_project_signal": 11,
+    "education": 32,
+    "job_seeker": 6,
+    "crypto_or_earnings_recruitment": 2,
+    "news_content": 12,
+    "employment_vacancy": 2
   },
   "web_rejects": {
-    "no_project_signal": 153,
-    "platform_or_product_promo": 16,
-    "weak_project_signal": 17
+    "no_project_signal": 135,
+    "weak_project_signal": 20,
+    "platform_or_product_promo": 19
   },
   "hub_rejects": {},
-  "accepted_classes": {
-    "WARM PROJECT": 1
-  },
-  "project_types": {
-    "WEBSITE": 1
-  },
-  "languages": {
-    "RU": 1
-  },
-  "started_at": "2026-12-06T01:53:38.966800+00:00",
-  "completed_at": "2026-12-06T01:54:42.627248+00:00",
-  "new_leads": 1,
+  "accepted_classes": {},
+  "project_types": {},
+  "languages": {},
+  "started_at": "2026-12-06T10:53:17.018655+00:00",
+  "completed_at": "2026-12-06T10:54:20.833275+00:00",
+  "new_leads": 0,
   "alerts": 0
 }
