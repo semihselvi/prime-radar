@@ -1,14 +1,20 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-07T15:15:59.032576+00:00",
+  "scanned_at": "2026-12-08T05:08:54.461306+00:00",
   "groups": 124,
-  "messages": 20206,
-  "matches": 16,
+  "messages": 20261,
+  "matches": 17,
   "niche_studio": 2,
-  "one_bed": 14,
+  "one_bed": 15,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-07T15:30:25+00:00",
+      "url": "https://t.me/severnyi_kipr/1760140",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-12-07T14:22:02+00:00",
