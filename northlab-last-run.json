@@ -2,11 +2,11 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1355,
+  "telegram_messages": 1388,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 226,
-  "web_accepted": 8,
+  "web_raw": 202,
+  "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
   "hub_source_counts": {
@@ -57,55 +57,47 @@
       "failures": {}
     },
     "forums": {
-      "status": "no_targets",
-      "attempted": 0,
+      "status": "unavailable",
+      "attempted": 7,
       "succeeded": 0,
-      "failed": 0,
-      "failures": {}
+      "failed": 7,
+      "failures": {
+        "extractor_exit_1": 7
+      }
     }
   },
   "hub_youtube_urls": 0,
-  "hub_forum_urls": 0,
+  "hub_forum_urls": 7,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,reddit"
+    "source_unavailable_or_degraded:bluesky,forums,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 8,
+  "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 775,
-    "duplicate_text": 324,
-    "marketplace_ad": 72,
-    "education": 33,
-    "bot_author": 129,
+    "no_project_signal": 834,
+    "marketplace_ad": 68,
+    "duplicate_text": 322,
+    "news_content": 3,
+    "education": 38,
+    "weak_project_signal": 9,
+    "crypto_or_earnings_recruitment": 1,
+    "bot_author": 107,
     "job_seeker": 3,
-    "weak_project_signal": 10,
-    "employment_vacancy": 1,
-    "service_provider_promo": 1,
-    "news_content": 7
+    "employment_vacancy": 3
   },
   "web_rejects": {
-    "no_project_signal": 139,
-    "service_provider_promo": 2,
-    "community_directory": 1,
-    "platform_or_product_promo": 12,
-    "weak_project_signal": 20,
-    "existing_site_task_not_development": 2
+    "no_project_signal": 135,
+    "platform_or_product_promo": 16,
+    "weak_project_signal": 23,
+    "existing_site_task_not_development": 3
   },
   "hub_rejects": {},
-  "accepted_classes": {
-    "HOT PROJECT": 3,
-    "WARM PROJECT": 5
-  },
-  "project_types": {
-    "WEBSITE": 8
-  },
-  "languages": {
-    "EN": 7,
-    "RU": 1
-  },
-  "started_at": "2026-12-08T13:40:46.425537+00:00",
-  "completed_at": "2026-12-08T13:41:54.463119+00:00",
-  "new_leads": 8,
+  "accepted_classes": {},
+  "project_types": {},
+  "languages": {},
+  "started_at": "2026-12-08T20:51:24.070063+00:00",
+  "completed_at": "2026-12-08T20:52:30.266700+00:00",
+  "new_leads": 0,
   "alerts": 0
 }
