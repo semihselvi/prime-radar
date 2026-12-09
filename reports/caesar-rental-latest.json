@@ -1,14 +1,38 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-08T18:19:49.512448+00:00",
+  "scanned_at": "2026-12-09T03:50:21.879424+00:00",
   "groups": 124,
-  "messages": 20284,
-  "matches": 24,
+  "messages": 20412,
+  "matches": 28,
   "niche_studio": 4,
-  "one_bed": 20,
+  "one_bed": 24,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-08T19:57:14+00:00",
+      "url": "https://t.me/Kibris_Cyprus/278464",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-08T19:56:27+00:00",
+      "url": "https://t.me/cyprusy/1290497",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-08T19:55:17+00:00",
+      "url": "https://t.me/NorthCyprus_Island/190890",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-08T19:54:44+00:00",
+      "url": "https://t.me/cyprusprop/988630",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-12-08T17:51:55+00:00",
