@@ -2,11 +2,11 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1230,
+  "telegram_messages": 1257,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 216,
-  "web_accepted": 3,
+  "web_raw": 211,
+  "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
   "hub_source_counts": {
@@ -71,43 +71,30 @@
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 3,
+  "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 743,
-    "marketplace_ad": 60,
-    "duplicate_text": 264,
-    "employment_vacancy": 4,
-    "job_seeker": 2,
-    "weak_project_signal": 9,
-    "education": 30,
-    "bot_author": 104,
-    "crypto_or_earnings_recruitment": 2,
-    "news_content": 12,
-    "existing_site_task_not_development": 1
+    "no_project_signal": 752,
+    "marketplace_ad": 73,
+    "bot_author": 103,
+    "duplicate_text": 265,
+    "education": 25,
+    "job_seeker": 4,
+    "news_content": 13,
+    "weak_project_signal": 13,
+    "employment_vacancy": 10
   },
   "web_rejects": {
-    "no_project_signal": 129,
-    "platform_or_product_promo": 12,
-    "developer_showcase": 1,
-    "service_provider": 1,
-    "weak_project_signal": 27,
-    "existing_site_task_not_development": 1,
-    "education": 1
+    "no_project_signal": 136,
+    "platform_or_product_promo": 11,
+    "weak_project_signal": 21,
+    "employment_vacancy": 2
   },
   "hub_rejects": {},
-  "accepted_classes": {
-    "WARM PROJECT": 2,
-    "HOT PROJECT": 1
-  },
-  "project_types": {
-    "WEBSITE": 3,
-    "ECOMMERCE": 1
-  },
-  "languages": {
-    "EN": 3
-  },
-  "started_at": "2026-12-11T07:18:40.153745+00:00",
-  "completed_at": "2026-12-11T07:19:46.803727+00:00",
-  "new_leads": 3,
+  "accepted_classes": {},
+  "project_types": {},
+  "languages": {},
+  "started_at": "2026-12-11T10:36:36.778848+00:00",
+  "completed_at": "2026-12-11T10:37:34.776829+00:00",
+  "new_leads": 0,
   "alerts": 0
 }
