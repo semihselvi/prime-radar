@@ -1,14 +1,56 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-10T07:45:35.923655+00:00",
+  "scanned_at": "2026-12-11T01:38:34.480856+00:00",
   "groups": 124,
-  "messages": 20411,
-  "matches": 27,
-  "niche_studio": 6,
-  "one_bed": 21,
+  "messages": 20393,
+  "matches": 28,
+  "niche_studio": 5,
+  "one_bed": 23,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T17:46:26+00:00",
+      "url": "https://t.me/iskele_LongBeach/332964",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T17:45:56+00:00",
+      "url": "https://t.me/cyprusy/1290601",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T17:45:10+00:00",
+      "url": "https://t.me/Kibris_Cyprus/278509",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T17:44:13+00:00",
+      "url": "https://t.me/NorthCyprus_Island/191382",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T17:43:26+00:00",
+      "url": "https://t.me/cyprusprop/988979",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-10T11:04:04+00:00",
+      "url": "https://t.me/NorthCyprus_Island/191240",
+      "price_mentions": []
+    },
+    {
+      "kind": "niche_studio",
+      "date": "2026-12-10T09:37:39+00:00",
+      "url": "https://t.me/NorthCyprus_Island/191213",
+      "price_mentions": []
+    },
     {
       "kind": "niche_studio",
       "date": "2026-12-10T07:20:31+00:00",
@@ -82,14 +124,6 @@
       "price_mentions": []
     },
     {
-      "kind": "1+1",
-      "date": "2026-12-08T07:07:38+00:00",
-      "url": "https://t.me/northern_cyprus_forum/349299",
-      "price_mentions": [
-        "€ 1 "
-      ]
-    },
-    {
       "kind": "niche_studio",
       "date": "2026-12-08T07:05:23+00:00",
       "url": "https://t.me/cyprusprop/988476",
@@ -99,36 +133,6 @@
       "kind": "1+1",
       "date": "2026-12-07T14:22:02+00:00",
       "url": "https://t.me/cyprusprop/988398",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-07T14:18:47+00:00",
-      "url": "https://t.me/northern_cyprus_forum/349214",
-      "price_mentions": []
-    },
-    {
-      "kind": "niche_studio",
-      "date": "2026-12-07T06:10:16+00:00",
-      "url": "https://t.me/cyprusprop/988300",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-06T19:45:49+00:00",
-      "url": "https://t.me/cyprusprop/988288",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-06T16:02:53+00:00",
-      "url": "https://t.me/cyprusprop/988268",
-      "price_mentions": []
-    },
-    {
-      "kind": "niche_studio",
-      "date": "2026-12-06T12:26:01+00:00",
-      "url": "https://t.me/NorthCyprus_Island/190381",
       "price_mentions": []
     },
     {
