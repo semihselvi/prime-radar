@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1061,
+  "telegram_messages": 1058,
   "telegram_global_queries": 22,
   "telegram_global_messages": 234,
-  "web_raw": 217,
+  "web_raw": 221,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -57,51 +57,47 @@
       "failures": {}
     },
     "forums": {
-      "status": "unavailable",
-      "attempted": 6,
+      "status": "no_targets",
+      "attempted": 0,
       "succeeded": 0,
-      "failed": 6,
-      "failures": {
-        "extractor_exit_1": 6
-      }
+      "failed": 0,
+      "failures": {}
     }
   },
   "hub_youtube_urls": 0,
-  "hub_forum_urls": 6,
+  "hub_forum_urls": 0,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,forums,reddit"
+    "source_unavailable_or_degraded:bluesky,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 1,
+  "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 626,
-    "education": 25,
-    "marketplace_ad": 69,
-    "weak_project_signal": 9,
-    "news_content": 14,
-    "duplicate_text": 203,
-    "bot_author": 110,
-    "job_seeker": 4,
-    "employment_vacancy": 1
+    "no_project_signal": 604,
+    "weak_project_signal": 15,
+    "marketplace_ad": 56,
+    "duplicate_text": 251,
+    "news_content": 13,
+    "education": 23,
+    "bot_author": 92,
+    "crypto_or_earnings_recruitment": 1,
+    "employment_vacancy": 3,
+    "job_seeker": 1
   },
   "web_rejects": {
-    "no_project_signal": 123,
-    "platform_or_product_promo": 12,
-    "weak_project_signal": 22
+    "no_project_signal": 134,
+    "platform_or_product_promo": 14,
+    "weak_project_signal": 30,
+    "existing_site_task_not_development": 1,
+    "education": 1,
+    "content_article": 1
   },
   "hub_rejects": {},
-  "accepted_classes": {
-    "WARM PROJECT": 1
-  },
-  "project_types": {
-    "WEBSITE": 1
-  },
-  "languages": {
-    "RU": 1
-  },
-  "started_at": "2026-12-12T10:44:18.141981+00:00",
-  "completed_at": "2026-12-12T10:45:28.747807+00:00",
-  "new_leads": 1,
+  "accepted_classes": {},
+  "project_types": {},
+  "languages": {},
+  "started_at": "2026-12-12T17:19:56.029901+00:00",
+  "completed_at": "2026-12-12T17:21:03.701901+00:00",
+  "new_leads": 0,
   "alerts": 0
 }
