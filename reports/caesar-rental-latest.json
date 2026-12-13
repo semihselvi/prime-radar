@@ -1,14 +1,44 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-13T02:08:30.686867+00:00",
-  "groups": 124,
-  "messages": 20250,
-  "matches": 25,
+  "scanned_at": "2026-12-13T16:06:34.245791+00:00",
+  "groups": 125,
+  "messages": 20245,
+  "matches": 26,
   "niche_studio": 4,
-  "one_bed": 21,
+  "one_bed": 22,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-13T14:46:12+00:00",
+      "url": "https://t.me/northern_cyprus_forum/350157",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-13T14:44:23+00:00",
+      "url": "https://t.me/ChatRealEstateSales7/209892",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-13T14:43:25+00:00",
+      "url": "https://t.me/severnyy_kipr_chat/186222",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-13T14:41:33+00:00",
+      "url": "https://t.me/NorthCyprus_Island/191881",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-13T14:40:48+00:00",
+      "url": "https://t.me/cyprusprop/989312",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-12-10T17:46:26+00:00",
@@ -89,38 +119,14 @@
     },
     {
       "kind": "1+1",
-      "date": "2026-12-08T19:55:17+00:00",
-      "url": "https://t.me/NorthCyprus_Island/190890",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-08T19:54:44+00:00",
-      "url": "https://t.me/cyprusprop/988630",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
       "date": "2026-12-08T17:51:55+00:00",
       "url": "https://t.me/cyprusy/1290490",
       "price_mentions": []
     },
     {
       "kind": "1+1",
-      "date": "2026-12-08T17:50:37+00:00",
-      "url": "https://t.me/NorthCyprus_Island/190871",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
       "date": "2026-12-08T17:50:22+00:00",
       "url": "https://t.me/Kibris_Cyprus/278461",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-08T17:49:43+00:00",
-      "url": "https://t.me/cyprusprop/988617",
       "price_mentions": []
     },
     {
