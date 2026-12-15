@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1307,
+  "telegram_messages": 1275,
   "telegram_global_queries": 22,
-  "telegram_global_messages": 234,
-  "web_raw": 229,
+  "telegram_global_messages": 236,
+  "web_raw": 218,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -57,40 +57,42 @@
       "failures": {}
     },
     "forums": {
-      "status": "no_targets",
-      "attempted": 0,
+      "status": "unavailable",
+      "attempted": 6,
       "succeeded": 0,
-      "failed": 0,
-      "failures": {}
+      "failed": 6,
+      "failures": {
+        "extractor_exit_1": 6
+      }
     }
   },
   "hub_youtube_urls": 0,
-  "hub_forum_urls": 0,
+  "hub_forum_urls": 6,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,reddit"
+    "source_unavailable_or_degraded:bluesky,forums,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
   "qualification_review": 1,
   "rejects": {
-    "marketplace_ad": 69,
-    "no_project_signal": 772,
-    "education": 23,
-    "duplicate_text": 298,
-    "news_content": 9,
-    "weak_project_signal": 16,
-    "existing_site_task_not_development": 1,
+    "no_project_signal": 736,
+    "marketplace_ad": 73,
+    "bot_author": 119,
+    "duplicate_text": 284,
     "job_seeker": 5,
-    "employment_vacancy": 2,
-    "bot_author": 112
+    "education": 26,
+    "employment_vacancy": 3,
+    "service_provider_promo": 1,
+    "weak_project_signal": 16,
+    "news_content": 14
   },
   "web_rejects": {
     "no_project_signal": 150,
-    "platform_or_product_promo": 14,
-    "weak_project_signal": 21,
+    "platform_or_product_promo": 9,
+    "weak_project_signal": 15,
     "existing_site_task_not_development": 1,
-    "existing_job_help": 1,
-    "education": 1
+    "education": 1,
+    "content_article": 1
   },
   "hub_rejects": {},
   "accepted_classes": {
@@ -102,8 +104,8 @@
   "languages": {
     "RU": 1
   },
-  "started_at": "2026-12-15T11:41:48.455559+00:00",
-  "completed_at": "2026-12-15T11:42:50.805446+00:00",
+  "started_at": "2026-12-15T15:06:31.111648+00:00",
+  "completed_at": "2026-12-15T15:08:28.336186+00:00",
   "new_leads": 1,
   "alerts": 0
 }
