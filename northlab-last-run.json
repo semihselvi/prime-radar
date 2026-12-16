@@ -2,17 +2,17 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 95,
-  "telegram_messages": 1326,
+  "telegram_messages": 1339,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
-  "web_raw": 216,
-  "web_accepted": 4,
-  "hub_raw": 100,
+  "web_raw": 221,
+  "web_accepted": 0,
+  "hub_raw": 0,
   "hub_accepted": 0,
   "hub_source_counts": {
     "reddit": 0,
     "bluesky": 0,
-    "youtube": 100,
+    "youtube": 0,
     "forums": 0
   },
   "source_health": {
@@ -50,9 +50,9 @@
       }
     },
     "youtube": {
-      "status": "healthy",
-      "attempted": 1,
-      "succeeded": 1,
+      "status": "no_targets",
+      "attempted": 0,
+      "succeeded": 0,
       "failed": 0,
       "failures": {}
     },
@@ -64,52 +64,45 @@
       "failures": {}
     }
   },
-  "hub_youtube_urls": 1,
+  "hub_youtube_urls": 0,
   "hub_forum_urls": 0,
   "errors": [
     "source_unavailable_or_degraded:bluesky,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 5,
+  "qualification_review": 1,
   "rejects": {
-    "no_project_signal": 737,
-    "education": 31,
+    "no_project_signal": 742,
+    "education": 33,
     "marketplace_ad": 66,
-    "duplicate_text": 289,
     "weak_project_signal": 16,
-    "job_seeker": 8,
-    "bot_author": 157,
+    "duplicate_text": 296,
     "service_provider_promo": 1,
     "crypto_or_earnings_recruitment": 2,
-    "employment_vacancy": 7,
+    "job_seeker": 8,
+    "bot_author": 157,
+    "employment_vacancy": 6,
     "news_content": 14
   },
   "web_rejects": {
-    "no_project_signal": 130,
+    "no_project_signal": 140,
     "platform_or_product_promo": 13,
-    "developer_showcase": 1,
-    "weak_project_signal": 27,
+    "weak_project_signal": 26,
     "existing_site_task_not_development": 1
   },
-  "hub_rejects": {
-    "no_project_signal": 99,
-    "duplicate": 1
-  },
+  "hub_rejects": {},
   "accepted_classes": {
-    "HOT PROJECT": 2,
-    "WARM PROJECT": 3
+    "HOT PROJECT": 1
   },
   "project_types": {
-    "WEBSITE": 5,
-    "ECOMMERCE": 1
+    "WEBSITE": 1
   },
   "languages": {
-    "RU": 1,
-    "EN": 4
+    "RU": 1
   },
-  "started_at": "2026-12-15T22:08:40.299104+00:00",
-  "completed_at": "2026-12-15T22:09:50.094060+00:00",
-  "new_leads": 5,
+  "started_at": "2026-12-16T03:56:47.469666+00:00",
+  "completed_at": "2026-12-16T03:57:46.487212+00:00",
+  "new_leads": 1,
   "alerts": 0
 }
