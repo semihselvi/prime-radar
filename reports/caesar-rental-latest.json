@@ -1,14 +1,20 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-16T02:23:56.597770+00:00",
+  "scanned_at": "2026-12-16T15:30:25.201791+00:00",
   "groups": 125,
-  "messages": 20240,
-  "matches": 25,
-  "niche_studio": 3,
+  "messages": 20243,
+  "matches": 24,
+  "niche_studio": 2,
   "one_bed": 22,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-16T06:20:17+00:00",
+      "url": "https://t.me/cyprusprop/989701",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-12-15T19:51:44+00:00",
@@ -59,20 +65,8 @@
     },
     {
       "kind": "niche_studio",
-      "date": "2026-12-14T09:44:46+00:00",
-      "url": "https://t.me/northern_cyprus_forum/350302",
-      "price_mentions": []
-    },
-    {
-      "kind": "niche_studio",
       "date": "2026-12-14T09:43:58+00:00",
       "url": "https://t.me/NorthCyprus_Island/191995",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-13T14:44:23+00:00",
-      "url": "https://t.me/ChatRealEstateSales7/209892",
       "price_mentions": []
     },
     {
