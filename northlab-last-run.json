@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 96,
-  "telegram_messages": 1174,
+  "telegram_messages": 1144,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
-  "web_raw": 213,
+  "web_raw": 209,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -36,8 +36,7 @@
       "succeeded": 0,
       "failed": 5,
       "failures": {
-        "http_404": 1,
-        "http_429": 4
+        "http_429": 5
       }
     },
     "bluesky": {
@@ -57,46 +56,46 @@
       "failures": {}
     },
     "forums": {
-      "status": "unavailable",
-      "attempted": 7,
+      "status": "no_targets",
+      "attempted": 0,
       "succeeded": 0,
-      "failed": 7,
-      "failures": {
-        "extractor_exit_1": 7
-      }
+      "failed": 0,
+      "failures": {}
     }
   },
   "hub_youtube_urls": 0,
-  "hub_forum_urls": 7,
+  "hub_forum_urls": 0,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,forums,reddit"
+    "source_unavailable_or_degraded:bluesky,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
   "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 728,
-    "duplicate_text": 243,
-    "marketplace_ad": 60,
-    "education": 27,
-    "weak_project_signal": 13,
-    "employment_vacancy": 5,
-    "news_content": 3,
+    "no_project_signal": 702,
+    "marketplace_ad": 61,
+    "duplicate_text": 233,
+    "education": 28,
+    "crypto_or_earnings_recruitment": 2,
+    "weak_project_signal": 12,
+    "employment_vacancy": 9,
     "bot_author": 94,
     "job_seeker": 2,
-    "crypto_or_earnings_recruitment": 2
+    "news_content": 4
   },
   "web_rejects": {
-    "no_project_signal": 140,
-    "platform_or_product_promo": 12,
-    "weak_project_signal": 31
+    "no_project_signal": 125,
+    "platform_or_product_promo": 15,
+    "weak_project_signal": 28,
+    "community_directory": 1,
+    "education": 1
   },
   "hub_rejects": {},
   "accepted_classes": {},
   "project_types": {},
   "languages": {},
-  "started_at": "2026-12-18T23:59:06.177535+00:00",
-  "completed_at": "2026-12-19T00:00:09.506969+00:00",
+  "started_at": "2026-12-19T08:34:49.868035+00:00",
+  "completed_at": "2026-12-19T08:35:54.040318+00:00",
   "new_leads": 0,
   "alerts": 0
 }
