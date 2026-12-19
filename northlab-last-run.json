@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 96,
-  "telegram_messages": 1044,
+  "telegram_messages": 1024,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
-  "web_raw": 212,
+  "web_raw": 230,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -57,50 +57,49 @@
       "failures": {}
     },
     "forums": {
-      "status": "unavailable",
-      "attempted": 7,
+      "status": "no_targets",
+      "attempted": 0,
       "succeeded": 0,
-      "failed": 7,
-      "failures": {
-        "extractor_exit_1": 7
-      }
+      "failed": 0,
+      "failures": {}
     }
   },
   "hub_youtube_urls": 0,
-  "hub_forum_urls": 7,
+  "hub_forum_urls": 0,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,forums,reddit"
+    "source_unavailable_or_degraded:bluesky,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
   "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 596,
-    "marketplace_ad": 52,
-    "education": 25,
-    "crypto_or_earnings_recruitment": 1,
-    "duplicate_text": 255,
-    "bot_author": 86,
-    "news_content": 12,
-    "employment_vacancy": 7,
+    "no_project_signal": 573,
     "weak_project_signal": 8,
-    "job_seeker": 4,
+    "marketplace_ad": 47,
+    "duplicate_text": 253,
+    "education": 23,
+    "employment_vacancy": 7,
+    "bot_author": 98,
+    "crypto_or_earnings_recruitment": 2,
+    "news_content": 12,
+    "job_seeker": 3,
     "existing_site_task_not_development": 1
   },
   "web_rejects": {
-    "no_project_signal": 140,
-    "platform_or_product_promo": 12,
-    "weak_project_signal": 25,
-    "service_provider_promo": 3,
-    "employment_vacancy": 1,
-    "marketplace_directory": 1
+    "no_project_signal": 148,
+    "platform_or_product_promo": 15,
+    "weak_project_signal": 30,
+    "existing_site_task_not_development": 1,
+    "education": 1,
+    "content_article": 1,
+    "service_provider_promo": 3
   },
   "hub_rejects": {},
   "accepted_classes": {},
   "project_types": {},
   "languages": {},
-  "started_at": "2026-12-19T18:50:24.806210+00:00",
-  "completed_at": "2026-12-19T18:51:30.276595+00:00",
+  "started_at": "2026-12-19T23:29:17.576163+00:00",
+  "completed_at": "2026-12-19T23:30:18.524381+00:00",
   "new_leads": 0,
   "alerts": 0
 }
