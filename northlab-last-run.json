@@ -2,11 +2,11 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 92,
-  "telegram_messages": 1091,
+  "telegram_messages": 1164,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
   "web_raw": 230,
-  "web_accepted": 5,
+  "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
   "hub_source_counts": {
@@ -71,43 +71,35 @@
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 5,
+  "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 607,
-    "education": 26,
-    "marketplace_ad": 63,
-    "bot_author": 124,
-    "employment_vacancy": 3,
-    "duplicate_text": 241,
-    "news_content": 12,
-    "weak_project_signal": 15,
-    "service_provider_promo": 2,
-    "job_seeker": 1
+    "no_project_signal": 620,
+    "marketplace_ad": 87,
+    "education": 27,
+    "weak_project_signal": 11,
+    "duplicate_text": 274,
+    "news_content": 13,
+    "employment_vacancy": 4,
+    "bot_author": 122,
+    "job_seeker": 5,
+    "existing_site_task_not_development": 1,
+    "crypto_or_earnings_recruitment": 1,
+    "service_provider_promo": 2
   },
   "web_rejects": {
-    "no_project_signal": 132,
-    "weak_project_signal": 34,
-    "platform_or_product_promo": 14,
-    "editorial_question_not_purchase": 1,
+    "no_project_signal": 142,
+    "platform_or_product_promo": 15,
+    "weak_project_signal": 28,
     "existing_site_task_not_development": 1,
+    "employment_vacancy": 1,
     "education": 2
   },
   "hub_rejects": {},
-  "accepted_classes": {
-    "HOT PROJECT": 3,
-    "WARM PROJECT": 2
-  },
-  "project_types": {
-    "WEBSITE": 5,
-    "ECOMMERCE": 1,
-    "SOFTWARE": 2,
-    "MOBILE_APP": 2
-  },
-  "languages": {
-    "EN": 5
-  },
-  "started_at": "2026-12-21T09:39:36.959453+00:00",
-  "completed_at": "2026-12-21T09:40:39.238110+00:00",
-  "new_leads": 5,
+  "accepted_classes": {},
+  "project_types": {},
+  "languages": {},
+  "started_at": "2026-12-21T18:12:50.791124+00:00",
+  "completed_at": "2026-12-21T18:13:53.671924+00:00",
+  "new_leads": 0,
   "alerts": 0
 }
