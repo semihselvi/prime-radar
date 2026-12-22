@@ -1,14 +1,20 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-22T06:44:22.194900+00:00",
+  "scanned_at": "2026-12-22T16:00:43.934668+00:00",
   "groups": 126,
-  "messages": 20025,
+  "messages": 20022,
   "matches": 15,
-  "niche_studio": 3,
-  "one_bed": 12,
+  "niche_studio": 4,
+  "one_bed": 11,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "niche_studio",
+      "date": "2026-12-22T07:05:18+00:00",
+      "url": "https://t.me/cyprusprop/990700",
+      "price_mentions": []
+    },
     {
       "kind": "niche_studio",
       "date": "2026-12-21T14:01:54+00:00",
@@ -25,12 +31,6 @@
       "kind": "1+1",
       "date": "2026-12-20T14:03:17+00:00",
       "url": "https://t.me/NorthCyprus_Island/193140",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-20T10:41:03+00:00",
-      "url": "https://t.me/severnyi_kipr/1763904",
       "price_mentions": []
     },
     {
