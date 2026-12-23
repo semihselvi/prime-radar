@@ -2,11 +2,11 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 92,
-  "telegram_messages": 1123,
+  "telegram_messages": 1098,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
   "web_raw": 230,
-  "web_accepted": 0,
+  "web_accepted": 9,
   "hub_raw": 0,
   "hub_accepted": 0,
   "hub_source_counts": {
@@ -71,33 +71,44 @@
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
-  "qualification_review": 0,
+  "qualification_review": 9,
   "rejects": {
-    "no_project_signal": 584,
     "education": 30,
-    "marketplace_ad": 68,
-    "bot_author": 125,
-    "weak_project_signal": 14,
-    "duplicate_text": 278,
-    "service_provider_promo": 1,
-    "job_seeker": 3,
-    "employment_vacancy": 5,
-    "news_content": 14,
+    "no_project_signal": 611,
+    "marketplace_ad": 76,
+    "duplicate_text": 240,
     "crypto_or_earnings_recruitment": 3,
-    "existing_site_task_not_development": 1
+    "weak_project_signal": 12,
+    "bot_author": 108,
+    "news_content": 13,
+    "job_seeker": 4,
+    "employment_vacancy": 4
   },
   "web_rejects": {
-    "no_project_signal": 136,
-    "platform_or_product_promo": 16,
-    "weak_project_signal": 36,
+    "no_project_signal": 132,
+    "content_article": 1,
+    "platform_or_product_promo": 15,
+    "weak_project_signal": 29,
+    "employment_vacancy": 2,
     "existing_site_task_not_development": 1
   },
   "hub_rejects": {},
-  "accepted_classes": {},
-  "project_types": {},
-  "languages": {},
-  "started_at": "2026-12-23T00:44:17.334871+00:00",
-  "completed_at": "2026-12-23T00:45:15.185469+00:00",
-  "new_leads": 0,
+  "accepted_classes": {
+    "WARM PROJECT": 4,
+    "HOT PROJECT": 5
+  },
+  "project_types": {
+    "WEBSITE": 9,
+    "ECOMMERCE": 1,
+    "MOBILE_APP": 2,
+    "AUTOMATION": 1,
+    "SOFTWARE": 2
+  },
+  "languages": {
+    "EN": 9
+  },
+  "started_at": "2026-12-23T09:07:43.593838+00:00",
+  "completed_at": "2026-12-23T09:08:46.028166+00:00",
+  "new_leads": 9,
   "alerts": 0
 }
