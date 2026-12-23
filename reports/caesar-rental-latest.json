@@ -1,14 +1,22 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-23T08:56:09.324091+00:00",
-  "groups": 115,
-  "messages": 19964,
-  "matches": 15,
+  "scanned_at": "2026-12-23T17:23:42.136452+00:00",
+  "groups": 126,
+  "messages": 19929,
+  "matches": 16,
   "niche_studio": 4,
-  "one_bed": 11,
+  "one_bed": 12,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-23T17:11:22+00:00",
+      "url": "https://t.me/NorthCyprus_Island/193786",
+      "price_mentions": [
+        "480 фунтов"
+      ]
+    },
     {
       "kind": "niche_studio",
       "date": "2026-12-22T07:05:18+00:00",
