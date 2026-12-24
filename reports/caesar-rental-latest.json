@@ -1,10 +1,10 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-24T06:07:24.430780+00:00",
+  "scanned_at": "2026-12-24T13:53:40.520614+00:00",
   "groups": 126,
-  "messages": 19956,
-  "matches": 16,
-  "niche_studio": 4,
+  "messages": 19899,
+  "matches": 15,
+  "niche_studio": 3,
   "one_bed": 12,
   "unlinked": 0,
   "errors": 0,
@@ -39,12 +39,6 @@
       "kind": "1+1",
       "date": "2026-12-20T14:03:17+00:00",
       "url": "https://t.me/NorthCyprus_Island/193140",
-      "price_mentions": []
-    },
-    {
-      "kind": "niche_studio",
-      "date": "2026-12-19T08:06:06+00:00",
-      "url": "https://t.me/NorthCyprus_Island/192918",
       "price_mentions": []
     },
     {
