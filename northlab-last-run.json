@@ -2,10 +2,10 @@
   "status": "degraded",
   "version": "3.0-single-buyer-decision",
   "telegram_groups": 96,
-  "telegram_messages": 1017,
+  "telegram_messages": 994,
   "telegram_global_queries": 22,
   "telegram_global_messages": 236,
-  "web_raw": 209,
+  "web_raw": 230,
   "web_accepted": 0,
   "hub_raw": 0,
   "hub_accepted": 0,
@@ -50,51 +50,55 @@
       }
     },
     "youtube": {
-      "status": "no_targets",
-      "attempted": 0,
-      "succeeded": 0,
+      "status": "healthy",
+      "attempted": 1,
+      "succeeded": 1,
       "failed": 0,
       "failures": {}
     },
     "forums": {
-      "status": "no_targets",
-      "attempted": 0,
+      "status": "unavailable",
+      "attempted": 2,
       "succeeded": 0,
-      "failed": 0,
-      "failures": {}
+      "failed": 2,
+      "failures": {
+        "extractor_exit_1": 2
+      }
     }
   },
-  "hub_youtube_urls": 0,
-  "hub_forum_urls": 0,
+  "hub_youtube_urls": 1,
+  "hub_forum_urls": 2,
   "errors": [
-    "source_unavailable_or_degraded:bluesky,reddit"
+    "source_unavailable_or_degraded:bluesky,forums,reddit"
   ],
   "delivery_attempts": 0,
   "delivery_failures": 0,
   "qualification_review": 0,
   "rejects": {
-    "no_project_signal": 554,
-    "marketplace_ad": 72,
-    "education": 33,
-    "duplicate_text": 241,
-    "news_content": 8,
+    "no_project_signal": 538,
+    "marketplace_ad": 61,
+    "bot_author": 96,
+    "duplicate_text": 238,
+    "crypto_or_earnings_recruitment": 1,
+    "education": 34,
+    "existing_site_task_not_development": 1,
     "weak_project_signal": 9,
-    "bot_author": 93,
-    "employment_vacancy": 4,
-    "job_seeker": 5
+    "news_content": 10,
+    "job_seeker": 5,
+    "employment_vacancy": 3
   },
   "web_rejects": {
-    "no_project_signal": 132,
-    "platform_or_product_promo": 11,
-    "weak_project_signal": 22,
-    "existing_site_task_not_development": 2
+    "no_project_signal": 155,
+    "platform_or_product_promo": 9,
+    "weak_project_signal": 24,
+    "existing_site_task_not_development": 1
   },
   "hub_rejects": {},
   "accepted_classes": {},
   "project_types": {},
   "languages": {},
-  "started_at": "2026-12-26T15:16:05.435497+00:00",
-  "completed_at": "2026-12-26T15:17:13.502182+00:00",
+  "started_at": "2026-12-26T19:09:21.531648+00:00",
+  "completed_at": "2026-12-26T19:10:25.728964+00:00",
   "new_leads": 0,
   "alerts": 0
 }
