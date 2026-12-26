@@ -1,10 +1,10 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-26T18:57:49.587910+00:00",
+  "scanned_at": "2026-12-26T23:46:37.124694+00:00",
   "groups": 126,
-  "messages": 19607,
-  "matches": 13,
-  "niche_studio": 2,
+  "messages": 19580,
+  "matches": 12,
+  "niche_studio": 1,
   "one_bed": 11,
   "unlinked": 0,
   "errors": 0,
@@ -34,12 +34,6 @@
       "price_mentions": [
         "480 фунтов"
       ]
-    },
-    {
-      "kind": "niche_studio",
-      "date": "2026-12-22T07:05:18+00:00",
-      "url": "https://t.me/cyprusprop/990700",
-      "price_mentions": []
     },
     {
       "kind": "1+1",
