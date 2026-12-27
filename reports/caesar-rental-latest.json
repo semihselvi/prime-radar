@@ -1,10 +1,10 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-27T19:02:13.395221+00:00",
+  "scanned_at": "2026-12-27T23:53:40.532659+00:00",
   "groups": 126,
   "messages": 19517,
-  "matches": 13,
-  "niche_studio": 1,
+  "matches": 12,
+  "niche_studio": 0,
   "one_bed": 12,
   "unlinked": 0,
   "errors": 0,
@@ -13,12 +13,6 @@
       "kind": "1+1",
       "date": "2026-12-27T08:51:10+00:00",
       "url": "https://t.me/northern_cyprus_forum/351761",
-      "price_mentions": []
-    },
-    {
-      "kind": "niche_studio",
-      "date": "2026-12-25T10:44:11+00:00",
-      "url": "https://t.me/severnyi_kipr/1765087",
       "price_mentions": []
     },
     {
