@@ -1,14 +1,20 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-27T05:42:44.295466+00:00",
+  "scanned_at": "2026-12-27T13:13:20.024110+00:00",
   "groups": 126,
-  "messages": 19573,
-  "matches": 12,
+  "messages": 19521,
+  "matches": 13,
   "niche_studio": 1,
-  "one_bed": 11,
+  "one_bed": 12,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "1+1",
+      "date": "2026-12-27T08:51:10+00:00",
+      "url": "https://t.me/northern_cyprus_forum/351761",
+      "price_mentions": []
+    },
     {
       "kind": "niche_studio",
       "date": "2026-12-25T10:44:11+00:00",
