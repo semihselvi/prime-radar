@@ -1,14 +1,26 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-29T01:58:19.356159+00:00",
+  "scanned_at": "2026-12-29T09:37:46.611804+00:00",
   "groups": 126,
-  "messages": 19399,
-  "matches": 11,
-  "niche_studio": 0,
-  "one_bed": 11,
+  "messages": 19401,
+  "matches": 13,
+  "niche_studio": 1,
+  "one_bed": 12,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
+    {
+      "kind": "niche_studio",
+      "date": "2026-12-29T07:05:23+00:00",
+      "url": "https://t.me/cyprusprop/991762",
+      "price_mentions": []
+    },
+    {
+      "kind": "1+1",
+      "date": "2026-12-29T07:02:01+00:00",
+      "url": "https://t.me/cyprusprop/991761",
+      "price_mentions": []
+    },
     {
       "kind": "1+1",
       "date": "2026-12-27T08:51:10+00:00",
