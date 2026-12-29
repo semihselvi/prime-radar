@@ -1,11 +1,11 @@
 {
   "status": "completed",
-  "scanned_at": "2026-12-29T09:37:46.611804+00:00",
+  "scanned_at": "2026-12-29T18:04:38.015948+00:00",
   "groups": 126,
-  "messages": 19401,
-  "matches": 13,
+  "messages": 19350,
+  "matches": 12,
   "niche_studio": 1,
-  "one_bed": 12,
+  "one_bed": 11,
   "unlinked": 0,
   "errors": 0,
   "public_offers": [
@@ -25,12 +25,6 @@
       "kind": "1+1",
       "date": "2026-12-27T08:51:10+00:00",
       "url": "https://t.me/northern_cyprus_forum/351761",
-      "price_mentions": []
-    },
-    {
-      "kind": "1+1",
-      "date": "2026-12-25T06:01:09+00:00",
-      "url": "https://t.me/cyprusprop/991179",
       "price_mentions": []
     },
     {
